@@ -50,7 +50,7 @@ hdfc-bank-financial-analysis/
 
 ## Interactive dashboard
 
-**Power BI dashboard:** [Open the interactive dashboard](PASTE_YOUR_PUBLIC_POWER_BI_LINK_HERE)
+**Power BI dashboard:** https://app.powerbi.com/view?r=eyJrIjoiMTY1ZDNmNWUtMmRlNS00YTU4LWI1OGEtMGY3ZTBlMDgyODgxIiwidCI6IjVhZjUzMDNkLWM1ZGMtNDg4OC04Y2IzLTJmNGI4MDU5MGUxMyJ9
 
 The dashboard contains seven pages:
 
@@ -98,4 +98,4 @@ This project is for **educational and portfolio purposes only**. It does not con
 **Rachit Gupta**  
 Finance student | Financial analysis | Excel | Power BI
 
-- LinkedIn: PASTE_YOUR_LINKEDIN_PROFILE_LINK_HERE
+- LinkedIn: https://www.linkedin.com/in/rachit-gupta-991727298?utm_source=share_via&utm_content=profile&utm_medium=member_android
